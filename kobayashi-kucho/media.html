@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>空調メディア・お役立ちコラム | 小林空調株式会社（埼玉県草加市）</title>
+  <meta name="description" content="小林空調株式会社が発信する空調設備メディア。病院・学校・ショッピングモールなどの空調設計や省エネ、ダクト技術、保守点検について分かりやすく解説します。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Plus+Jakarta+Sans:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="./index.html" class="logo">
+        <svg class="logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#0C1D33"/>
+          <path d="M20 9C20 14 24 17 29 17C24 17 20 20 20 25C20 20 16 17 11 17C16 17 20 14 20 9Z" fill="#38BDF8"/>
+          <circle cx="20" cy="20" r="12" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="4 3"/>
+        </svg>
+        <span class="serif">小林空調株式会社</span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="./index.html#concept">私たちの想い</a></li>
+          <li><a href="./index.html#works">対応施設</a></li>
+          <li><a href="./media.html" class="active">メディア</a></li>
+          <li><a href="./recruit.html">採用情報</a></li>
+          <li><a href="./index.html#about">会社概要</a></li>
+        </ul>
+        <a href="./index.html#contact" class="header-cta">お問い合わせ</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Sub Hero -->
+  <section class="hero hero-sub">
+    <div class="hero-bg" style="background-image: url('./images/hero-hvac.jpg'); background-position: center;" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container" style="position: relative; z-index: 2;">
+      <div class="hero-pill">KOBAYASHI KUCHO MEDIA</div>
+      <h1 class="hero-title">
+        <span class="sub-accent">施設の「空気」を知る・学ぶ</span>
+        空調設備メディア・コラム
+      </h1>
+      <p class="hero-lead" style="margin-bottom: 0;">
+        病院・学校・商業施設における空調設計のポイントや、<br class="pc-br" />
+        省エネ・メンテナンスのノウハウをプロの視点でお届けします。
+      </p>
+    </div>
+
+    <div class="wave-divider wave-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%; height:48px;">
+        <path d="M0 32C260 64 520 6 780 34C1040 62 1260 12 1440 28V64H0V32Z" fill="#F8FBFD"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Articles List -->
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-cat="all">すべて（5）</button>
+        <button class="filter-btn" data-cat="facility">施設別ノウハウ</button>
+        <button class="filter-btn" data-cat="tech">施工・技術</button>
+        <button class="filter-btn" data-cat="maintenance">保守・省エネ</button>
+      </div>
+
+      <div class="works-grid" id="articlesGrid">
+        <!-- Article 1 -->
+        <article class="work-card reveal" data-category="facility">
+          <a href="./articles/article-1.html" style="display: flex; flex-direction: column; height: 100%;">
+            <div class="work-thumb">
+              <img src="./images/work-hospital.jpg" alt="病院・医療施設の清浄空調" />
+              <span class="work-tag">施設別ノウハウ</span>
+              <div class="work-airflow-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round">
+                  <path d="M12 12c0-3 2.5-5 5-5 2.5 0 4 1.5 4 4 0 2.5-2 4-4 4h-5z"/>
+                  <path d="M12 12c0 3-2.5 5-5 5-2.5 0-4-1.5-4-4 0-2.5 2-4 4-4h5z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">2026.11.20 ｜ 医療施設</div>
+              <h2 class="work-title">病院の手術室・病棟に求められる「清浄空調」と換気設計の基本</h2>
+              <p class="work-desc">
+                院内感染を防ぎ、患者様と医療従事者が安心して過ごせる医療施設。エリアごとの圧力差管理やHEPAフィルタの役割を解説します。
+              </p>
+              <span class="work-readmore">記事を読む →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="work-card reveal" data-category="facility">
+          <a href="./articles/article-2.html" style="display: flex; flex-direction: column; height: 100%;">
+            <div class="work-thumb">
+              <img src="./images/work-school.jpg" alt="学校教室の空調設備" />
+              <span class="work-tag">施設別ノウハウ</span>
+              <div class="work-airflow-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round">
+                  <path d="M12 12c0-3 2.5-5 5-5 2.5 0 4 1.5 4 4 0 2.5-2 4-4 4h-5z"/>
+                  <path d="M12 12c0 3-2.5 5-5 5-2.5 0-4-1.5-4-4 0-2.5 2-4 4-4h5z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">2026.11.08 ｜ 教育施設</div>
+              <h2 class="work-title">学校の教室・体育館を快適にする最新空調と省エネ更新のポイント</h2>
+              <p class="work-desc">
+                熱中症対策や換気基準への対応が急務となる教育現場。学習効率を高める気流づくりと、長期休暇中のスムーズな工事計画について。
+              </p>
+              <span class="work-readmore">記事を読む →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="work-card reveal" data-category="facility">
+          <a href="./articles/article-3.html" style="display: flex; flex-direction: column; height: 100%;">
+            <div class="work-thumb">
+              <img src="./images/work-mall.jpg" alt="ショッピングモール吹き抜けの空調" />
+              <span class="work-tag">施設別ノウハウ</span>
+              <div class="work-airflow-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round">
+                  <path d="M12 12c0-3 2.5-5 5-5 2.5 0 4 1.5 4 4 0 2.5-2 4-4 4h-5z"/>
+                  <path d="M12 12c0 3-2.5 5-5 5-2.5 0-4-1.5-4-4 0-2.5 2-4 4-4h5z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">2026.10.25 ｜ 商業施設</div>
+              <h2 class="work-title">ショッピングモールの大空間・吹き抜けをムラなく冷暖房する気流制御</h2>
+              <p class="work-desc">
+                人の出入りが多い商業施設では、外気の流入や階層ごとの温度差が課題になりがち。ゾーン別制御による快適性と省エネの両立法をご紹介します。
+              </p>
+              <span class="work-readmore">記事を読む →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Article 4 -->
+        <article class="work-card reveal" data-category="tech">
+          <a href="./articles/article-4.html" style="display: flex; flex-direction: column; height: 100%;">
+            <div class="work-thumb">
+              <img src="./images/media-duct.jpg" alt="高精度に施工された天井裏の空調ダクト" />
+              <span class="work-tag">施工・技術</span>
+              <div class="work-airflow-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round">
+                  <path d="M12 12c0-3 2.5-5 5-5 2.5 0 4 1.5 4 4 0 2.5-2 4-4 4h-5z"/>
+                  <path d="M12 12c0 3-2.5 5-5 5-2.5 0-4-1.5-4-4 0-2.5 2-4 4-4h5z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">2026.10.12 ｜ ダクト・配管</div>
+              <h2 class="work-title">天井裏の美しいダクト配管が、空調の寿命と静音性を左右する理由</h2>
+              <p class="work-desc">
+                完成後は見えなくなる天井裏こそ、空調職人の腕の見せどころ。空気抵抗を減らし、結露や騒音を防ぐ丁寧な施工のこだわりをお伝えします。
+              </p>
+              <span class="work-readmore">記事を読む →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Article 5 -->
+        <article class="work-card reveal" data-category="maintenance">
+          <a href="./articles/article-5.html" style="display: flex; flex-direction: column; height: 100%;">
+            <div class="work-thumb">
+              <img src="./images/media-maintenance.jpg" alt="風速計で空調設備を点検する技術者" />
+              <span class="work-tag">保守・省エネ</span>
+              <div class="work-airflow-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round">
+                  <path d="M12 12c0-3 2.5-5 5-5 2.5 0 4 1.5 4 4 0 2.5-2 4-4 4h-5z"/>
+                  <path d="M12 12c0 3-2.5 5-5 5-2.5 0-4-1.5-4-4 0-2.5 2-4 4-4h5z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">2026.09.28 ｜ メンテナンス</div>
+              <h2 class="work-title">電気代削減と故障予防に直結！大型空調機のプロによる定期メンテナンスとは</h2>
+              <p class="work-desc">
+                「まだ動くから大丈夫」と放置すると、消費電力の増加や真夏の突然の停止につながることも。プロの点検で見るべき重要ポイントを解説します。
+              </p>
+              <span class="work-readmore">記事を読む →</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">小林空調株式会社</div>
+          <div class="footer-meta">
+            代表取締役：小林 勉<br />
+            〒340-0022 埼玉県草加市瀬崎6丁目10-25<br />
+            TEL：048-951-5245
+          </div>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="./index.html#concept">私たちの想い</a></li>
+          <li><a href="./index.html#works">対応施設</a></li>
+          <li><a href="./media.html">メディア</a></li>
+          <li><a href="./recruit.html">採用情報</a></li>
+          <li><a href="./index.html#about">会社概要</a></li>
+          <li><a href="./index.html#contact">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div class="footer-copy">
+        &copy; 小林空調株式会社 All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+    navMenu.querySelectorAll('a').forEach((l) => l.addEventListener('click', () => navMenu.classList.remove('open')));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Category Filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#articlesGrid .work-card');
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        cards.forEach((card) => {
+          card.style.display = (cat === 'all' || card.dataset.category === cat) ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
